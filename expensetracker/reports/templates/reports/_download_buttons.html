@@ -1,8 +1,0 @@
-<div class="d-flex flex-wrap gap-2">
-    <a class="btn btn-outline-secondary btn-sm" href="{% url 'reports:download' report_type=report_type file_format='pdf' %}{% if request.GET %}?{{ request.GET.urlencode }}{% endif %}">
-        Download PDF
-    </a>
-    <a class="btn btn-outline-success btn-sm" href="{% url 'reports:download' report_type=report_type file_format='xlsx' %}{% if request.GET %}?{{ request.GET.urlencode }}{% endif %}">
-        Download Excel
-    </a>
-</div>
